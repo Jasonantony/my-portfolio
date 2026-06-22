@@ -187,7 +187,7 @@ const PortfolioUnique = () => {
                 {/* Photo Container */} 
                 <div className="absolute inset-0 rounded-2xl sm:rounded-3xl overflow-hidden border-4 sm:border-8 border-white shadow-lg sm:shadow-2xl">
                   <img 
-                    src="\me.jpg" 
+                    src="/me.jpg" 
                     alt="Jason Antony"
                     onError={(e) => {
                       e.target.style.display = 'none';
