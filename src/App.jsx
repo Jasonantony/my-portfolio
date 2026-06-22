@@ -1,8 +1,9 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Menu, X, Mail, ExternalLink, Code2, Briefcase, BookOpen, Star, ChevronRight } from 'lucide-react';
 import { Analytics } from '@vercel/analytics/react'
 const PortfolioUnique = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  // eslint-disable-next-line no-unused-vars
   const [hoveredProject, setHoveredProject] = useState(null);
 
   const projects = [
@@ -466,6 +467,9 @@ const PortfolioUnique = () => {
           <p className="text-xs sm:text-sm mt-2">📍 Salem, India | 📞 +91 9345932806</p>
         </div>
       </footer>
+      
+      {/* Vercel Analytics */}
+      <Analytics />
     </div>
   );
 };
